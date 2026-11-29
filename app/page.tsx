@@ -189,6 +189,7 @@ export default function Portfolio() {
 
       {/* Hero Section */}
       <section className="max-w-5xl mx-auto px-6 py-16">
+        
         <h1 className="text-3xl mb-4">hi, i&apos;m vivendra.</h1>
         <div className="text-muted-foreground text-sm leading-relaxed space-y-2">
           <div>i&apos;m a developer interested in fullstack web, iot, blockchain, networking technologies and ai. Currently a student at APU, passionate about technology and continuous learning.</div>
@@ -221,6 +222,7 @@ export default function Portfolio() {
                   </span>
                 </div>
               </div>
+
       </section>
 
       <div className="w-full">
