@@ -210,7 +210,8 @@ export default function Portfolio() {
                   <span>diploma in ICT @APU</span>
                 </div>
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                  <span className="material-symbols-outlined !text-[20px]"> subdirectory_arrow_right</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m560-120-57-57 144-143H200v-480h80v400h367L503-544l56-57 241 241-240 240Z"/></svg>
+                  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=prompt_suggestion" />
                   <span>certified in CCNA, CCNP, MTA, MCSA, CompTIA A+ & Network+</span>
                 </div>
               </div>
