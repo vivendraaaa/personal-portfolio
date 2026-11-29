@@ -197,7 +197,7 @@ export default function Portfolio() {
             {' '}or{' '}
             <a href="mailto:vivendraaaa@gmail.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">vivendraaaa@gmail.com</a>
                 </div>
-                <div className="flex items-center gap-2 text-sm text-muted-foreground font-heading">
+                <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m560-120-57-57 144-143H200v-480h80v400h367L503-544l56-57 241 241-240 240Z"/></svg>
                   <span>Part-time Sales Advisor <a href="https://www.jdsports.my/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-semibold font-serif">@ JD Sports Malaysia</a></span>
                 </div>
