@@ -199,15 +199,26 @@ export default function Portfolio() {
                 </div>
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m560-120-57-57 144-143H200v-480h80v400h367L503-544l56-57 241 241-240 240Z"/></svg>
-                  <span>Part-time Sales Advisor <a href="https://www.jdsports.my/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-semibold font-serif">@ JD Sports Malaysia</a></span>
+                  <span>
+                    <span className="font-bold">Part-time Sales Advisor</span> @{' '}
+                    <a href="https://www.jdsports.my/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-semibold font-serif">JD Sports Malaysia</a>
+                  </span>
                 </div>
+
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m560-120-57-57 144-143H200v-480h80v400h367L503-544l56-57 241 241-240 240Z"/></svg>
-                  <span>SYS ENG Intern @ Beyond2u Sdn Bhd | Cheras, Bank Negara Malaysia & Sasana Kijang</span>
+                  <span>
+                    <span className="font-bold">SYS ENG Intern</span> @{' '}
+                    <a href="https://www.beyond2u.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-semibold font-serif">Beyond2u Sdn Bhd</a>
+                  </span>
                 </div>
+
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m560-120-57-57 144-143H200v-480h80v400h367L503-544l56-57 241 241-240 240Z"/></svg>
-                  <span>diploma in ICT @ APU</span>
+                  <span>
+                    <span className="font-bold">Diploma in ICT</span> @{' '}
+                    <a href="https://www.apu.edu.my/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-semibold font-serif">APU</a>
+                  </span>
                 </div>
               </div>
       </section>
