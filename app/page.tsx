@@ -189,16 +189,16 @@ export default function Portfolio() {
 
       {/* Hero Section */}
       <section className="max-w-5xl mx-auto px-6 py-16">
-        
+
         <h1 className="text-3xl mb-4">hi, i&apos;m vivendra.</h1>
-        <div className="text-muted-foreground text-sm leading-relaxed space-y-2">
+        <div className="text-muted-foreground text-base leading-relaxed space-y-2">
           <div>i&apos;m a developer interested in fullstack web, iot, blockchain, networking technologies and ai. Currently a student at APU, passionate about technology and continuous learning.</div>
           <div className="pt-2">
             <a href="https://drive.google.com/file/d/1bVx-5-BMWIp9xTdWt_TIHi3rF1qujdNa/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">resume</a>
             {' '}or{' '}
             <a href="mailto:vivendraaaa@gmail.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">vivendraaaa@gmail.com</a>
                 </div>
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex items-center gap-2 text-base text-muted-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m560-120-57-57 144-143H200v-480h80v400h367L503-544l56-57 241 241-240 240Z"/></svg>
                   <span>
                     <span className="font-bold">Part-time Sales Advisor</span> @{' '}
@@ -206,15 +206,15 @@ export default function Portfolio() {
                   </span>
                 </div>
 
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex items-center gap-2 text-base text-muted-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m560-120-57-57 144-143H200v-480h80v400h367L503-544l56-57 241 241-240 240Z"/></svg>
                   <span>
                     <span className="font-bold">SYS ENG Intern</span> @{' '}
-                    <a href="https://www.beyond2u.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-semibold font-serif">Beyond2u Sdn Bhd</a>
+                    <a href="https://www.beyond2u.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-semibold font-serif">Beyond2u Sdn Bhd</a>{' '} | Cheras Operation Office, Bank Negara Malaysia & Sasana Kijang
                   </span>
                 </div>
 
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex items-center gap-2 text-base text-muted-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m560-120-57-57 144-143H200v-480h80v400h367L503-544l56-57 241 241-240 240Z"/></svg>
                   <span>
                     <span className="font-bold">Diploma in ICT</span> @{' '}
