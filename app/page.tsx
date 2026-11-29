@@ -194,7 +194,7 @@ export default function Portfolio() {
         <div className="text-muted-foreground text-base leading-relaxed space-y-2">
           <div>i&apos;m a developer interested in fullstack web, iot, blockchain, networking technologies and ai. Currently a student at APU, passionate about technology and continuous learning.</div>
           <div className="pt-2">
-            <a href="https://drive.google.com/file/d/1bVx-5-BMWIp9xTdWt_TIHi3rF1qujdNa/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">resume</a>
+            <a href="https://drive.google.com/file/d/1zkY4enOx8jiE951Rzw6Ke_ryrN74r1jE/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">resume</a>
             {' '}or{' '}
             <a href="mailto:vivendraaaa@gmail.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">vivendraaaa@gmail.com</a>
                 </div>
